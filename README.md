@@ -15,6 +15,11 @@ Inside an iframe (as on the gallery) the switcher hides itself.
 Dependency-free Python: skins.py (6 palettes/layouts), content.py (niche copy), render.py (CSS + section engine),
 build.py (writes niche files), landing.py (writes index.html). Run `python3 build.py && python3 landing.py`.
 
+## Motion
+Scroll-reveal and the hero gradients are CSS transform/opacity only, driven by one inline IntersectionObserver
+(no library, no new request). `prefers-reduced-motion: reduce` turns all of it off and shows content immediately.
+Content is never hidden if JS fails (reveal styles only apply under `html.js`).
+
 ## Before going live
 - Phone/WhatsApp in every CTA is +91 88784 30001 (wa.me/918878430001). Change OWNER_PHONE / OWNER_TEL / OWNER_WA
   in content.py and the same constants in landing.py, then rebuild.
