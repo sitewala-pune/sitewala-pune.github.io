@@ -131,7 +131,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 90px;font-size:14px;color
 <div class="glpanel"><div class="glstage">
 <canvas class="gl" data-niche="dental" data-accent="#06b6d4" data-brand="#1d4ed8" aria-hidden="true"></canvas>
 <span class="glsh"></span></div>
-<p class="glcap">3D accent - plain panel pe, photo pe nahi. Niche ke hisaab se shape badalta hai.</p></div>
+<p class="glcap">Har business ka apna 3D accent - clinic, gym, salon, restaurant, coaching. Aapke kaam ke hisaab se.</p></div>
 <div class="phonewrap"><div class="phone"><img src="img/phone-demo.webp" width="420" height="908" alt="Demo site on a phone" loading="eager" fetchpriority="high" decoding="async"></div>
 <p class="phonecap">Ye asli demo hai - dental.html, phone pe</p></div>
 </div></section>
@@ -269,7 +269,7 @@ document.querySelectorAll('.thumb').forEach(function(t){tio.observe(t)});
  if(!force&&conn.effectiveType&&/2g|slow-2g|3g/.test(conn.effectiveType))return;
  function go(){var u=(location.pathname.indexOf('/p/')>-1?'../':'')+'js/scene.min.js';
  import(new URL(u,location.href).href).then(function(m){
-   cs.forEach(function(cv){try{m.mount(cv,cv.dataset.niche,cv.dataset.accent,cv.dataset.brand,{panel:true});
+   cs.forEach(function(cv){try{var h=m.mount(cv,cv.dataset.niche,cv.dataset.accent,cv.dataset.brand,{panel:true}); var seq=['dental','gym','salon','restaurant','coaching'],i=0; if(!reduce&&h&&h.setNiche){setInterval(function(){i=(i+1)%seq.length; h.setNiche(seq[i]);},4200);}
      var host=cv.closest('.photo,.hero3d'); if(host)host.classList.add('gl-on');}catch(e){}});
  }).catch(function(){});}
  if(force){go();}
