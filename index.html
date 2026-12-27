@@ -173,7 +173,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 90px;font-size:14px;color
 <label for="ln2">Niche</label><select id="ln2"><option value="dental">Dental clinics</option><option value="physio">Physio & diagnostics</option><option value="gym">Gyms & fitness studios</option><option value="restaurant">Restaurants & cafes</option><option value="salon">Salons & spas</option></select>
 <label for="ld">Kaunsa demo pasand aaya (optional)</label><input id="ld" placeholder="e.g. Midnight wala">
 <button class="btn wa" type="submit">WhatsApp pe bhejo</button>
-<p id="lead-ok" hidden style="margin-top:12px;font-weight:600;color:var(--brand)">Bhej diya. WhatsApp khul raha hai - reply wahin milega.</p>
+<p id="lead-ok" hidden style="margin-top:12px;font-weight:600;color:var(--brand)"></p>
 </form>
 <p class="note">Ya seedha message karo: <a href="https://wa.me/918878430001?text=Hi%2C%20mujhe%20apne%20business%20ke%20liye%20website%20chahiye.%20Details%20bhej%20raha%20hu" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">+91 88784 30001</a></p>
 </div></section>
@@ -194,8 +194,9 @@ function sendLead(e){
     phone:document.getElementById('lp').value,niche:document.getElementById('ln2').value,
     demo:document.getElementById('ld').value,page:location.href,ts:new Date().toISOString()};
   var t='Website enquiry%0AName: '+d.name+'%0ABusiness: '+d.business+'%0APhone: '+d.phone+'%0ANiche: '+d.niche+(d.demo?('%0ADemo: '+d.demo):'');
-  if(LEAD_ENDPOINT){fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).catch(function(){});}
-  var ok=document.getElementById('lead-ok'); if(ok){ok.hidden=false;}
+  var ok=document.getElementById('lead-ok');
+  if(ok){ok.hidden=false;ok.textContent='WhatsApp khul raha hai - message wahan bhej do. Reply wahin milega.';}
+  if(LEAD_ENDPOINT){fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){if(r.ok&&ok){ok.textContent='WhatsApp khul raha hai - message wahan bhej do. Reply wahin milega. Enquiry save ho gayi.';}}).catch(function(){});}
   window.open('https://wa.me/918878430001?text='+t,'_blank');
   return false;
 }
