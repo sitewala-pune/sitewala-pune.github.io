@@ -1,0 +1,152 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kalinga Seafood Restaurant — preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+:root{--fh:'Plus Jakarta Sans',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--ink:#0f172a;--muted:#5b6478;--bg:#fff;--surface:#fff;--line:#e5e7eb;--brand:#1d4ed8;--onbrand:#fff;--radius:16px;--shadow:none}
+body{background:#0b1020;color:#0f172a;font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.variant{background:var(--bg);color:var(--ink);font-family:var(--fb)}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--fh);line-height:1.1;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(30px,8.4vw,54px);font-weight:800}
+h2{font-size:clamp(22px,5.6vw,32px);font-weight:700}
+h3{font-size:17px;font-weight:700}
+p{margin:0}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 18px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.btn{font-family:var(--fb);display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:999px;
+  font-weight:700;font-size:15px;border:1px solid transparent;min-height:48px}
+.btn-primary{background:var(--brand);color:var(--onbrand)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:transparent}
+.btn-wa{background:#25D366;color:#08240f}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.sec{padding:38px 0}
+.sec h2{margin-bottom:6px}
+.sec .lead{color:var(--muted);font-size:15px;max-width:56ch}
+.grid{display:grid;gap:12px}
+@media(min-width:720px){.grid.g2{grid-template-columns:1fr 1fr}.grid.g3{grid-template-columns:repeat(3,1fr)}}
+.svc{padding:18px;display:flex;gap:14px;align-items:flex-start}
+.svc .dot{width:34px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--brand) 14%,transparent);
+  color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:13px;flex:none}
+.svc b{display:block;font-size:15px}
+.svc span{color:var(--muted);font-size:13.5px}
+.person{padding:16px;display:flex;gap:12px;align-items:center}
+.avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand2));
+  color:var(--onbrand);display:grid;place-items:center;font-weight:800;flex:none;font-size:15px}
+.person b{display:block;font-size:15px}
+.person span{color:var(--muted);font-size:13px}
+.plist{overflow:hidden}
+.plist .row{display:flex;justify-content:space-between;gap:14px;padding:13px 16px;border-top:1px solid var(--line);font-size:14.5px}
+.plist .row:first-child{border-top:0}
+.plist .row b{color:var(--brand);white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{background:color-mix(in srgb,var(--brand) 8%,var(--surface));border-radius:12px;padding:10px 14px;font-size:13px;color:var(--muted)}
+.stat b{display:block;font-size:19px;color:var(--ink);font-family:var(--fh)}
+.hours{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.faq details{border-top:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:600;cursor:pointer;font-size:15px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq p{color:var(--muted);font-size:14px;padding-top:8px}
+footer{padding:34px 0 120px;color:var(--muted);font-size:13px}
+.cta-bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);z-index:40}
+.cta-bar .btn{flex:1}
+@media(min-width:720px){.cta-bar{display:none}}
+.demo-tag{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.08em;
+  text-transform:uppercase;background:var(--badge);color:#fff;padding:5px 9px;border-radius:6px}
+.photo{border-radius:var(--radius);background:linear-gradient(150deg,color-mix(in srgb,var(--brand) 22%,#fff),color-mix(in srgb,var(--brand2) 34%,#fff));
+  display:grid;place-items:center;position:relative;overflow:hidden;min-height:190px}
+.photo .motif{width:52%;color:color-mix(in srgb,var(--brand) 62%,#fff);opacity:.85}
+.photo:after{content:"";position:absolute;inset:0;background:
+  radial-gradient(320px 160px at 80% 0%,rgba(255,255,255,.55),transparent 70%)}
+.float{position:absolute;left:12px;bottom:12px;background:var(--surface);border-radius:12px;padding:9px 12px;
+  font-size:12px;box-shadow:0 10px 24px -14px rgba(0,0,0,.5);z-index:2}
+.float b{display:block;font-size:13px}
+.tt{width:100%;border-collapse:collapse;font-size:13px}
+.tt th,.tt td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:left}
+.tt th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tt td:first-child{font-weight:700;white-space:nowrap}
+.menu-tabs{display:flex;gap:8px;overflow:auto;padding-bottom:6px}
+.menu-tabs button{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 14px;border-radius:999px;
+  font-size:13px;font-weight:600;white-space:nowrap}
+.menu-tabs button[aria-selected="true"]{background:var(--brand);color:var(--onbrand);border-color:var(--brand)}
+.mi{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.mi b{font-size:14.5px}
+.mi span{display:block;color:var(--muted);font-size:12.5px}
+.mi i{font-style:normal;font-weight:700;color:var(--brand);white-space:nowrap}
+.book{padding:20px}
+.book label{display:block;font-size:12px;color:var(--muted);margin:10px 0 4px;font-weight:600}
+.book input,.book select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:var(--surface);color:var(--ink)}
+.switcher{display:none;position:sticky;top:0;z-index:60;gap:6px;overflow:auto;padding:8px 12px;background:#0f172a;color:#fff}
+.switcher a{font-size:12px;padding:7px 12px;border-radius:999px;border:1px solid #334155;color:#cbd5e1;white-space:nowrap}
+.switcher a[aria-current="true"]{background:#fff;color:#0f172a;border-color:#fff;font-weight:700}
+.switcher .lbl{font-size:11px;color:#94a3b8;align-self:center;padding-right:4px;white-space:nowrap}
+body.embed .switcher{display:none}
+body.pick .switcher{display:flex}
+.variant{display:none}
+.variant.on{display:block}
+.hero{padding:26px 0 8px}
+.hero-split .cols{display:grid;gap:18px}
+@media(min-width:820px){.hero-split .cols{grid-template-columns:1.1fr .9fr;align-items:center;gap:34px}}
+.hero h1 span{color:var(--brand)}
+.hero .sub{color:var(--muted);font-size:16px;margin-top:12px;max-width:46ch}
+.hero .acts{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.hero .acts .btn{flex:1 1 auto}
+.hero-center{text-align:center;padding:34px 0 10px}
+.hero-center .sub{margin:14px auto 0}
+.hero-center .acts{justify-content:center}
+.hero-dark{background:var(--hero-bg);color:var(--ink);padding:34px 0 40px}
+.hero-editorial{border-bottom:1px solid var(--line);padding:30px 0 26px}
+.hero-editorial h1{font-weight:400;letter-spacing:-.01em}
+.hero-band{background:var(--brand);color:var(--onbrand);padding:30px 0 56px}
+.hero-band h1,.hero-band .sub,.hero-band .eyebrow{color:var(--onbrand)}
+.hero-band .btn-primary{background:var(--onbrand);color:var(--brand)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.overlap{margin-top:-38px;position:relative;z-index:5}
+
+.pv-strip{position:sticky;top:0;z-index:90;background:#111;color:#fff;font-size:12px;line-height:1.45;
+ padding:8px 12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.pv-strip b{background:#ffd400;color:#111;padding:3px 8px;border-radius:4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.pv-strip span{color:#d7d7d7;max-width:52ch}
+.pv-strip a{color:#ffd400;font-weight:700;white-space:nowrap}
+body{padding-bottom:0}
+</style></head><body>
+
+<div class="pv-strip">
+  <b>PREVIEW &middot; live nahi hai</b>
+  <span>Ye page Satyam Khanna ne Kalinga Seafood Restaurant ke liye banaya hai, sirf dikhane ke liye. Koi booking is page se nahi hoti.</span>
+  <a href="https://wa.me/918878430001?text=Hi%2C%20mujhe%20wo%20preview%20page%20pasand%20aaya">Pasand aaye? WhatsApp karo</a>
+</div>
+<section class="variant on" style="--bg:#f7f9fc;--surface:#ffffff;--ink:#0f172a;--muted:#5b6478;--brand:#1d4ed8;--brand2:#06b6d4;--accent:#0ea5e9;--onbrand:#ffffff;--line:#e3e8f2;--radius:18px;--shadow:0 18px 40px -24px rgba(15,23,42,.45);--hero-bg:linear-gradient(135deg,#eef4ff 0%,#e6fbff 100%);--fh:'Plus Jakarta Sans',system-ui,sans-serif;--fb:'Inter',system-ui,sans-serif;--badge:#1d4ed8;"><header class="hero hero-split" style="background:var(--hero-bg)"><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;padding:14px 18px"><b style="font-family:var(--fh);font-size:17px">Kalinga Seafood Restaurant</b><a class="btn btn-primary" style="padding:10px 16px;min-height:40px;font-size:13px" href="https://wa.me/918878430001?text=Hi%2C%20mujhe%20wo%20preview%20page%20pasand%20aaya" target="_blank" rel="noopener">Book now</a></div><div class="wrap"><div class="cols"><div><h1 style="margin-top:6px">Kalinga Seafood Restaurant</h1><p class="sub">Business in Erandwane. Appointments, timings, directions aur WhatsApp booking - sab ek page pe.</p><div class="acts"><a class="btn btn-primary" href="https://wa.me/918878430001?text=Hi%2C%20mujhe%20wo%20preview%20page%20pasand%20aaya" target="_blank" rel="noopener">Book on WhatsApp</a><a class="btn btn-ghost" href="tel:+918878430001">Call +91 88784 30001</a></div><div class="stats" style="margin-top:20px"><div class="stat"><b>WhatsApp</b>booking</div><div class="stat"><b>1 tap</b>call</div><div class="stat"><b>Erandwane</b>location</div></div></div><div class="photo"><div class="motif"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="38"/><path d="M100 20v18M100 162v18M20 100h18M162 100h18"/></svg></div><div class="float"><b>Erandwane</b>Ye aapka page hai</div></div></div></div></header><section class="sec"><div class="wrap"><p class="eyebrow">Menu</p><h2>What is cooking</h2><div class="menu-tabs" style="margin-top:16px"><button aria-selected="true" onclick="menuTab(this,0)">Thali & mains</button><button aria-selected="false" onclick="menuTab(this,1)">Starters</button><button aria-selected="false" onclick="menuTab(this,2)">Drinks & desserts</button></div><div class="mpanel" data-i="0" style="display:block;margin-top:12px"><div class="mi"><div><b>Maharashtrian thali</b><span>2 sabzi, 4 chapati, rice, dal, solkadhi</span></div><i>₹249</i></div><div class="mi"><div><b>Mutton kolhapuri</b><span>With 3 chapati or rice</span></div><i>₹320</i></div><div class="mi"><div><b>Chicken handi</b><span>Half / full available</span></div><i>₹290</i></div><div class="mi"><div><b>Veg deluxe thali</b><span>Jain option on request</span></div><i>₹199</i></div></div><div class="mpanel" data-i="1" style="display:none;margin-top:12px"><div class="mi"><div><b>Kanda bhaji</b><span>Fried fresh, not reheated</span></div><i>₹90</i></div><div class="mi"><div><b>Chicken lollipop</b><span>6 pieces</span></div><i>₹210</i></div><div class="mi"><div><b>Paneer chilli</b><span>Dry or gravy</span></div><i>₹180</i></div><div class="mi"><div><b>Fish fry (surmai)</b><span>Rava fried, one piece</span></div><i>₹280</i></div></div><div class="mpanel" data-i="2" style="display:none;margin-top:12px"><div class="mi"><div><b>Solkadhi</b><span>House made</span></div><i>₹60</i></div><div class="mi"><div><b>Filter coffee</b><span>South Indian style</span></div><i>₹50</i></div><div class="mi"><div><b>Gulab jamun</b><span>2 pieces, warm</span></div><i>₹70</i></div><div class="mi"><div><b>Masala chaas</b><span>Salted, jeera</span></div><i>₹50</i></div></div><a class="btn btn-wa" style="margin-top:18px" href="https://wa.me/918878430001?text=Hi%2C%20order%20karna%20hai" target="_blank" rel="noopener">Order on WhatsApp</a></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Timings</p><h2>When we are open</h2><div style="margin-top:10px;max-width:420px"><div class="hours"><span>Mon – Sun</span><b>11:00 am – 11:00 pm</b></div><div class="hours"><span>Kitchen closes</span><b>10:30 pm</b></div></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Find us</p><h2>Location</h2>
+<div class="card" style="padding:18px;margin-top:16px">
+<div style="height:150px;border-radius:12px;background:
+ repeating-linear-gradient(45deg,color-mix(in srgb,var(--brand) 10%,#fff),color-mix(in srgb,var(--brand) 10%,#fff) 10px,#fff 10px,#fff 20px);
+ display:grid;place-items:center;font-size:12px;color:var(--muted)">Map embed goes here</div>
+<p style="margin-top:12px;font-size:14px">Shop 4, Lane 6, Erandwane &middot; Free parking</p>
+<a class="btn btn-ghost" style="margin-top:10px" href="https://maps.google.com/?q=Erandwane" target="_blank" rel="noopener">Open in Maps</a>
+</div></div></section><section class="sec faq"><div class="wrap"><p class="eyebrow">Questions</p><h2>Before you come</h2><div style="margin-top:12px"><details><summary>Do you deliver?</summary><p>We deliver within 3 km and take orders on WhatsApp and Swiggy.</p></details><details><summary>Is there family seating?</summary><p>Yes, 40 covers including a separate family section.</p></details><details><summary>Do you take party orders?</summary><p>Yes, 24 hours notice for 20+ thalis.</p></details></div></div></section><section class="sec"><div class="wrap"><div class="card book">
+<p class="eyebrow">Booking</p><h2>Book an appointment</h2>
+<p class="lead" style="margin-top:6px">Fill this and it opens WhatsApp with your details ready to send. We reply within working hours.</p>
+<form onsubmit="return waBook(event)">
+<label for="nm">Your name</label><input id="nm" required placeholder="Name">
+<label for="ph">Phone</label><input id="ph" required inputmode="tel" placeholder="10-digit mobile">
+<label for="sv">What do you need</label>
+<select id="sv"><option>Thali & mains</option><option>Starters</option><option>Drinks & desserts</option></select>
+<label for="dt">Preferred day &amp; time</label><input id="dt" placeholder="e.g. Saturday evening">
+<button class="btn btn-primary" style="width:100%;margin-top:16px" type="submit">Send on WhatsApp</button>
+</form></div></div></section><footer><div class="wrap" style="border-top:1px solid var(--line);padding-top:18px"><b style="color:var(--ink)">Kalinga Seafood Restaurant</b> &middot; Erandwane<br>Preview page banaya: <b style="color:var(--ink)">Satyam Khanna</b> &middot; +91 88784 30001 &middot; ye site live nahi hai, koi booking is page se nahi hoti.</div></footer><div class="cta-bar"><a class="btn btn-wa" href="https://wa.me/918878430001?text=Hi%2C%20mujhe%20apne%20business%20ke%20liye%20website%20chahiye" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-ghost" href="tel:+918878430001">Call</a></div></section>
+<script>
+function waBook(e){e.preventDefault();
+ var n=document.getElementById('nm').value,p=document.getElementById('ph').value,
+     s=document.getElementById('sv').value,d=document.getElementById('dt').value;
+ var t='Hi, appointment chahiye. Naam: '+n+', Phone: '+p+', Service: '+s+(d?(', Time: '+d):'');
+ window.open('https://wa.me/918878430001?text='+encodeURIComponent(t),'_blank');return false}
+function menuTab(btn,i){document.querySelectorAll('.menu-tabs button').forEach(function(b){b.setAttribute('aria-selected','false')});
+ btn.setAttribute('aria-selected','true');
+ document.querySelectorAll('.mpanel').forEach(function(p){p.style.display=(p.dataset.i==i)?'block':'none'})}
+</script></body></html>
