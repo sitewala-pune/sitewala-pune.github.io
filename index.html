@@ -32,6 +32,17 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);back
 .hero3d canvas{width:100%;height:100%;display:block}
 .hero3d.gl-on{opacity:.9}
 .hero .wrap{position:relative;z-index:1}
+.phonewrap{margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.phone{width:220px;border-radius:30px;border:7px solid #12161f;background:#12161f;
+ box-shadow:0 28px 50px -26px rgba(13,19,33,.55);overflow:hidden}
+.phone img{display:block;width:100%;height:auto;border-radius:24px}
+.phonecap{font-size:12px;color:var(--muted);text-align:center}
+@media(min-width:860px){
+ .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+ .phonewrap{grid-column:2;grid-row:1/span 2;margin-top:0}
+ .hero .wrap>*:not(.phonewrap){grid-column:1}
+ .phone{width:250px}
+}
 @media(max-width:719px){.hero3d{width:88%;right:-18%;top:34%;height:60%;opacity:0}.hero3d.gl-on{opacity:.55}}
 .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);font-weight:700}
 .hero p.sub{font-size:17px;color:var(--muted);margin-top:16px;max-width:52ch}
@@ -89,7 +100,6 @@ footer{border-top:1px solid var(--line);padding:30px 0 90px;font-size:14px;color
 <a class="btn p" style="min-height:40px;padding:0 16px;font-size:14px" href="https://wa.me/918878430001?text=Hi%2C%20mujhe%20apne%20business%20ke%20liye%20website%20chahiye.%20Details%20bhej%20raha%20hu" target="_blank" rel="noopener">WhatsApp</a></div></header>
 
 <section class="hero"><div class="wrap">
-<div class="hero3d" aria-hidden="true"><canvas class="gl" data-niche="coaching" data-accent="#00c2a8" data-brand="#0f3dff"></canvas></div>
 <p class="eyebrow">by Satyam Khanna, Pune &middot; ek aadmi, ek kaam</p>
 <h1 style="margin-top:12px">Aapke business ki website,<br><span style="color:var(--brand)">7 din me live</span>, ₹7,500 se.</h1>
 <p class="sub">Mobile pe fast khulti hai, Google pe dikhti hai, aur customer seedha WhatsApp pe booking karta hai. Fixed price. Aadha advance, aadha delivery pe.</p>
@@ -103,6 +113,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 90px;font-size:14px;color
 <div><b>4 saal</b>PHP, Laravel, Python, React</div>
 <div><b>Pune</b>milte hain, ya call pe</div>
 </div>
+<div class="phonewrap"><div class="phone"><img src="img/phone-demo.webp" width="420" height="908" alt="Demo site on a phone" loading="eager" fetchpriority="high" decoding="async"></div>
+<p class="phonecap">Ye asli demo hai - dental.html, phone pe</p></div>
 </div></section>
 
 <section class="sec" id="what"><div class="wrap">
@@ -218,19 +230,6 @@ function sendLead(e){
   return false;
 }
 
-
-(function(){
- var cs=document.querySelectorAll('canvas.gl'); if(!cs.length) return;
- var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- var conn=navigator.connection||{};
- if(reduce||navigator.saveData||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=2))return;
- if(conn.effectiveType&&/2g|slow-2g|3g/.test(conn.effectiveType))return;
- function go(){import('js/scene.min.js').then(function(m){
-   cs.forEach(function(cv){try{m.mount(cv,cv.dataset.niche,cv.dataset.accent,cv.dataset.brand);
-     var host=cv.closest('.photo,.hero3d'); if(host)host.classList.add('gl-on');}catch(e){}});
- }).catch(function(){});}
- if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:2500});else setTimeout(go,1200);
-})();
 
 
 var tio=new IntersectionObserver(function(es){es.forEach(function(e){
