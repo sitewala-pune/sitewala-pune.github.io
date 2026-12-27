@@ -173,7 +173,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 90px;font-size:14px;color
 <label for="ln2">Niche</label><select id="ln2"><option value="dental">Dental clinics</option><option value="physio">Physio & diagnostics</option><option value="gym">Gyms & fitness studios</option><option value="restaurant">Restaurants & cafes</option><option value="salon">Salons & spas</option><option value="coaching">Coaching classes</option></select>
 <label for="ld">Kaunsa demo pasand aaya (optional)</label><input id="ld" placeholder="e.g. Midnight wala">
 <button class="btn wa" type="submit">WhatsApp pe bhejo</button>
-<p id="lead-ok" hidden style="margin-top:12px;font-weight:600;color:var(--brand)"></p>
+<p id="lead-ok" role="status" aria-live="polite" style="display:none;margin-top:12px;font-size:14px;color:#0b6b3a;background:#eafaf1;border:1px solid #bfe9d2;border-radius:10px;padding:10px 12px"></p>
 </form>
 <p class="note">Ya seedha message karo: <a href="https://wa.me/918878430001?text=Hi%2C%20mujhe%20apne%20business%20ke%20liye%20website%20chahiye.%20Details%20bhej%20raha%20hu" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">+91 88784 30001</a></p>
 </div></section>
@@ -187,19 +187,31 @@ footer{border-top:1px solid var(--line);padding:30px 0 90px;font-size:14px;color
 <div class="sticky"><a class="btn wa" href="https://wa.me/918878430001?text=Hi%2C%20mujhe%20apne%20business%20ke%20liye%20website%20chahiye.%20Details%20bhej%20raha%20hu" target="_blank" rel="noopener">WhatsApp</a><a class="btn g" href="tel:+918878430001">Call</a></div>
 
 <script>
-var LEAD_ENDPOINT = "https://kitsuneai.onrender.com/leads"; // FastAPI endpoint that stores leads
+
+var LEAD_ENDPOINT = "https://kitsuneai.onrender.com/leads";
+var LEAD_MSG_BASE = "WhatsApp khul raha hai - message wahan bhej do. Reply wahin milega.";
+function leadOk(extra){
+  var el=document.getElementById('lead-ok');
+  if(!el) return;
+  el.textContent = LEAD_MSG_BASE + (extra ? ' ' + extra : '');
+  el.style.display='block';
+}
 function sendLead(e){
   e.preventDefault();
   var d={name:document.getElementById('ln').value,business:document.getElementById('lb').value,
     phone:document.getElementById('lp').value,niche:document.getElementById('ln2').value,
     demo:document.getElementById('ld').value,page:location.href,ts:new Date().toISOString()};
   var t='Website enquiry%0AName: '+d.name+'%0ABusiness: '+d.business+'%0APhone: '+d.phone+'%0ANiche: '+d.niche+(d.demo?('%0ADemo: '+d.demo):'');
-  var ok=document.getElementById('lead-ok');
-  if(ok){ok.hidden=false;ok.textContent='WhatsApp khul raha hai - message wahan bhej do. Reply wahin milega.';}
-  if(LEAD_ENDPOINT){fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){if(r.ok&&ok){ok.textContent='WhatsApp khul raha hai - message wahan bhej do. Reply wahin milega. Enquiry save ho gayi.';}}).catch(function(){});}
+  leadOk('');
+  if(LEAD_ENDPOINT){
+    fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+      .then(function(r){ if(r.ok) leadOk('Enquiry save ho gayi.'); })
+      .catch(function(){});
+  }
   window.open('https://wa.me/918878430001?text='+t,'_blank');
   return false;
 }
+
 document.querySelectorAll('.thumb').forEach(function(a){a.addEventListener('click',function(){});});
 </script>
 </body></html>
